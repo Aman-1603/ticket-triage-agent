@@ -7,8 +7,8 @@ Stack: ASP.NET Core (C#), EF Core, SQLite, React, TypeScript, plain CSS, xUnit.
 ## Progress
 
 - [x] Step 0: GitHub repo set up
-- [ ] Step 1: Hello-world C# console app
-- [ ] Step 2: API returns hard-coded tickets
+- [x] Step 1: Hello-world C# console app
+- [x] Step 2: API returns hard-coded tickets
 - [ ] Step 3: SQLite database and saving tickets
 - [ ] Step 4: AI triage (fake LLM first, then the real one)
 - [ ] Step 5: Filter and stats endpoints
